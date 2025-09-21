@@ -1,5 +1,5 @@
 class hello:
     def program(self):
-        print("hello world")
+        print("hello world and hello country")
 obj=hello()
 obj.program()
